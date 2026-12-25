@@ -6,7 +6,7 @@
 \alias{tidyldahelpers-package}
 \title{tidyldahelpers: Evaluate Topic Models Fit With 'tidylda'}
 \description{
-Helper functions for evaluating latent Dirichlet allocation models, built to work with 'tidylda'. Compares topics by Hellinger distance, matches topics between models, holds out tokens, and calculates perplexity and several coherence measures.
+Helper functions for evaluating latent Dirichlet allocation models, built to work with 'tidylda'. Compares topics by Hellinger distance, matches topics between models, holds out tokens, and calculates perplexity and several coherence measures. Also estimates Zipf's law from word counts.
 }
 \seealso{
 Useful links:

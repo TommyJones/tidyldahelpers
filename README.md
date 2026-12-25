@@ -19,6 +19,7 @@ early development, and its functions may change.
 | `holdout_tokens()` | Split a document term matrix by holding out random tokens |
 | `calc_perplexity()` | Perplexity, held-out or not |
 | `calc_coherence()` | Probabilistic, NPMI or UMass coherence, on words ranked by `beta` or `lambda` |
+| `estimate_zipf()` | Exponent of Zipf’s law, and the smooth word distribution it implies |
 
 ## Installation
 

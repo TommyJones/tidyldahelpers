@@ -3,6 +3,7 @@
 export(calc_coherence)
 export(calc_hellinger)
 export(calc_perplexity)
+export(estimate_zipf)
 export(holdout_tokens)
 export(match_topics)
 importFrom(Matrix,Matrix)

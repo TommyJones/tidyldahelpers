@@ -11,7 +11,7 @@ Authors@R:
 Description: Helper functions for evaluating latent Dirichlet allocation models,
     built to work with 'tidylda'. Compares topics by Hellinger distance, matches
     topics between models, holds out tokens, and calculates perplexity and several
-    coherence measures.
+    coherence measures. Also estimates Zipf's law from word counts.
 License: MIT + file LICENSE
 URL: https://github.com/TommyJones/tidyldahelpers
 BugReports: https://github.com/TommyJones/tidyldahelpers/issues
