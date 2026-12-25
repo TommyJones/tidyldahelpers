@@ -1,0 +1,33 @@
+Package: tidyldahelpers
+Type: Package
+Title: Evaluate Topic Models Fit With 'tidylda'
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Tommy",
+           family = "Jones",
+           role = c("aut", "cre"),
+           email = "jones.thos.w@gmail.com",
+           comment = c(ORCID = "0000-0001-6457-2452"))
+Description: Helper functions for evaluating latent Dirichlet allocation models,
+    built to work with 'tidylda'. Compares topics by Hellinger distance, matches
+    topics between models, holds out tokens, and calculates perplexity and several
+    coherence measures.
+License: MIT + file LICENSE
+URL: https://github.com/TommyJones/tidyldahelpers
+BugReports: https://github.com/TommyJones/tidyldahelpers/issues
+Depends: R (>= 3.5.0)
+Imports:
+    clue,
+    Matrix,
+    methods,
+    stats,
+    tibble,
+    tidylda
+Suggests:
+    testthat (>= 3.0.0)
+Remotes:
+    TommyJones/tidylda
+Encoding: UTF-8
+Language: en-US
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
