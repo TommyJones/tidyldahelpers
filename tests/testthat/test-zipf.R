@@ -56,3 +56,16 @@ test_that("estimate_zipf rejects data without a distribution to fit", {
   expect_error(estimate_zipf(cbind(c(1, 2), 0)), "two different words")
   expect_error(estimate_zipf(matrix(0.5, 2, 2)), "whole numbers")
 })
+
+test_that("dropping words after the fit gives the right shape, before does not", {
+  p <- zipf_probs(5000, 1.07)
+  x <- matrix(round(1e9 * p), 1)
+  keep <- -(1:50)
+  truth <- rbind(p[keep] / sum(p[keep]))
+
+  after <- estimate_zipf(x)$shape[keep]
+  before <- estimate_zipf(x[, keep, drop = FALSE])$shape
+
+  expect_lt(calc_hellinger(rbind(after / sum(after)), truth), 0.001)
+  expect_gt(calc_hellinger(rbind(before), truth), 0.1)
+})

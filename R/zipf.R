@@ -25,7 +25,9 @@
 #'   possible word, it tends to be slightly too high, because ranks come from the same
 #'   counts used to fit the curve (Pilgrim and Hills 2021).
 #' @note Fit this before removing stopwords. Without its most frequent words, a corpus no
-#'   longer follows a power law in rank, and the exponent comes out much too low.
+#'   longer follows a power law in rank, and the exponent comes out much too low. To get
+#'   the shape for the words you keep, drop the others from \code{shape} and divide by
+#'   the new sum.
 #' @references
 #' Pilgrim, C. and Hills, T. T. (2021). Bias in Zipf's law estimators. \emph{Scientific
 #' Reports}, 11, 17309. \doi{10.1038/s41598-021-96214-w}

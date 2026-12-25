@@ -41,7 +41,9 @@ Words are ranked by total count, and the exponent is the maximum likelihood
 }
 \note{
 Fit this before removing stopwords. Without its most frequent words, a corpus no
-  longer follows a power law in rank, and the exponent comes out much too low.
+  longer follows a power law in rank, and the exponent comes out much too low. To get
+  the shape for the words you keep, drop the others from \code{shape} and divide by
+  the new sum.
 }
 \examples{
 data <- tidylda::nih_sample_dtm
